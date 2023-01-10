@@ -1,4 +1,4 @@
-Welcome to the testgit2 wikI!
+# Dobrodošli pri Eventout # 
 
 ### ****Kaj je eventout**** ### 
 
