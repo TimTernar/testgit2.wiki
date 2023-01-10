@@ -6,4 +6,4 @@ Eventout je portal za prikaz dogodkov določenih žanr v določen času ali mest
 
 Stran ima trenutno 2000 dnevnih uporabnikov, kar je obsežno število, glede na našo starost kot stran (4 mesece). 
 
-### **** Kako je zgrajeno **** ###   
+### ****Kako je zgrajeno**** ###   
