@@ -2,7 +2,12 @@ Welcome to the testgit2 wikI!
 
 ### ****Kaj je eventout**** ### 
 
-Eventout je portal za prikaz dogodkov določenih žanr v določen času ali mestu. Spletno mesto je trenutno omejeno samo na ozemlje ****Slovenije, Avstrije in Hrvaške****, ampak upamo razširiti stran in njeno popularnost preko cele Evropske Unije. 
+Eventout je portal za prikaz dogodkov določenih žanr v določen času ali mestu. S našo stranjo lahko na enem enostavnem mestu:
+* izvedete o dogodkih
+* dodate vaše dogodke 
+* spoznate nove ljudi in organizatorje 
+
+ Spletno mesto je trenutno omejeno samo na ozemlje ****Slovenije, Avstrije in Hrvaške****, ampak upamo razširiti stran in njeno popularnost preko cele Evropske Unije. 
 
 Stran ima trenutno 2000 dnevnih uporabnikov, kar je obsežno število, glede na našo starost kot stran (4 mesece). 
 
