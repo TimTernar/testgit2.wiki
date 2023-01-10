@@ -13,4 +13,4 @@ Stran ima trenutno 2000 dnevnih uporabnikov, kar je obsežno število, glede na 
 
 ### ****Kako je zgrajeno**** ###   
 
-Eventout se razlikuje v majhna ekipa, katero sestavlja 4 ljudi. Spletni portal je čisto zastonj, kjer nič ni za doplačat 
+Eventout se razlikuje v majhna ekipa, katero sestavlja 4 ljudi. Spletni portal je čisto zastonj, kjer nič ni za doplačat. Če menite, da bi bili oseba, ki bi nam lahko pomagal, se nam pridružite v razvjanju. Vabimo tudi te, kateri imajo osebni interes v organizacijo dogodkov  
